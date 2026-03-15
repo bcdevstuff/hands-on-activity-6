@@ -1,0 +1,313 @@
+/* Reset & Typographics */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    background-color: #f5f5f5;
+    color: #333;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Typography Utility Classes */
+.text-body { font-size: 14px; }
+.text-small { font-size: 12px; color: #757575; }
+.text-bold { font-weight: bold; }
+.text-price { color: #ee4d2d; font-size: 18px; font-weight: bold; }
+.text-price-large { color: #ee4d2d; font-size: 28px; font-weight: bold; }
+.text-title { font-size: 20px; font-weight: 500; margin-bottom: 10px; display: block; }
+.text-center { text-align: center; }
+
+/* Layout Blocks */
+.header {
+    background-color: #ee4d2d; /* Shopee Orange / Lazada Gradient */
+    background: linear-gradient(-180deg,#f53d2d,#f63);
+    padding: 15px 0;
+    color: white;
+}
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 15px;
+}
+.header-logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+}
+.header-search {
+    background: white;
+    width: 600px;
+    height: 40px;
+    border-radius: 2px;
+    display: flex;
+    align-items: center;
+    padding: 0 10px;
+    color: #999;
+}
+
+.main-container {
+    max-width: 1200px;
+    margin: 20px auto;
+    display: flex;
+    gap: 20px;
+}
+
+/* Sidebar Placeholder */
+.sidebar {
+    width: 200px;
+    background: white;
+    padding: 15px;
+    border-radius: 2px;
+}
+.sidebar-title {
+    font-weight: bold;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #ebebeb;
+    padding-bottom: 10px;
+}
+.sidebar-item {
+    margin-bottom: 10px;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+}
+.checkbox-mock {
+    width: 14px;
+    height: 14px;
+    border: 1px solid #ccc;
+    margin-right: 8px;
+    display: inline-block;
+}
+
+/* Banner */
+.banner {
+    background-color: #ffb536; /* Banner mock */
+    height: 250px;
+    border-radius: 2px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+/* Content Area */
+.content {
+    flex: 1;
+}
+
+.sort-bar {
+    background: #eaeaea;
+    padding: 10px 15px;
+    margin-bottom: 15px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.sort-title { font-size: 14px; }
+.btn-sort {
+    background: white;
+    padding: 8px 15px;
+    border-radius: 2px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+.btn-sort.active {
+    background: #ee4d2d;
+    color: white;
+    border-color: #ee4d2d;
+}
+
+/* Grid Layout */
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 10px;
+}
+
+/* Product Card */
+.product-card {
+    background: white;
+    border: 1px solid #fafafa;
+    border-radius: 2px;
+    transition: transform 0.2s, box-shadow 0.2s;
+    display: block; /* Since it's an <a> tag */
+    overflow: hidden;
+}
+.product-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    border-color: #ee4d2d;
+}
+
+/* Updated for <img> tags */
+.product-img {
+    width: 100%;
+    aspect-ratio: 1;
+    display: block;
+    object-fit: cover;
+    background-color: #e0e0e0;
+}
+
+.product-info {
+    padding: 10px;
+}
+.product-title {
+    font-size: 12px;
+    line-height: 1.4;
+    height: 34px;
+    overflow: hidden;
+    margin-bottom: 5px;
+}
+.product-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+}
+.product-sold {
+    font-size: 12px;
+    color: #757575;
+}
+
+/* Lazada Style Detail Page */
+.breadcrumb {
+    font-size: 12px;
+    color: #1a9cb7;
+    margin-bottom: 15px;
+    display: flex;
+    gap: 5px;
+}
+
+.details-block {
+    background: white;
+    padding: 20px;
+    display: flex;
+    gap: 30px;
+    border-radius: 2px;
+}
+
+.gallery-section {
+    width: 400px;
+}
+.main-img {
+    width: 100%;
+    height: 400px;
+    display: block;
+    object-fit: cover;
+    background-color: #eee;
+    margin-bottom: 10px;
+}
+.thumbnail-strip {
+    display: flex;
+    gap: 10px;
+}
+.thumb {
+    width: 70px;
+    height: 70px;
+    display: block;
+    object-fit: cover;
+    background-color: #ccc;
+    border: 2px solid transparent;
+}
+.thumb:hover {
+    border-color: #f57224; /* Lazada Orange */
+}
+
+.info-section {
+    flex: 1;
+}
+
+.price-box {
+    background: #fafafa;
+    padding: 15px;
+    margin: 15px 0;
+}
+
+.variant-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+.variant-label {
+    width: 100px;
+    color: #757575;
+    font-size: 14px;
+}
+.variant-options {
+    display: flex;
+    gap: 10px;
+}
+.variant-btn {
+    border: 1px solid #ccc;
+    padding: 8px 15px;
+    font-size: 14px;
+    border-radius: 2px;
+    cursor: pointer;
+}
+.variant-btn:hover {
+    border-color: #f57224;
+    color: #f57224;
+}
+
+/* Buttons */
+.action-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+}
+.btn-buy {
+    background: #ffb916;
+    color: white;
+    padding: 15px 30px;
+    font-size: 16px;
+    text-align: center;
+    flex: 1;
+    border-radius: 2px;
+}
+.btn-cart {
+    background: #f57224;
+    color: white;
+    padding: 15px 30px;
+    font-size: 16px;
+    text-align: center;
+    flex: 1;
+    border-radius: 2px;
+}
+
+/* Seller Block mock */
+.seller-block {
+    background: #fafafa;
+    padding: 15px;
+    margin-top: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #efefef;
+}
+.seller-info {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+.seller-avatar {
+    width: 50px;
+    height: 50px;
+    display: block;
+    object-fit: cover;
+    background: #ccc;
+    border-radius: 50%;
+}
